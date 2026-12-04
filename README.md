@@ -11,12 +11,3 @@ Os cards inteiros e seus QR Codes agora abrem os respectivos links de teste **in
 
 Os links secundários dos cards continuam independentes. QR Codes SVG não foram recriados; confirme se seu conteúdo aponta aos mesmos links. Participantes precisam estar incluídos no teste interno na Play Console com uma conta Google autorizada.
 
-## Publicar (PowerShell)
-
-```powershell
-cd C:\Users\diego\Desktop\projetos\diegoluanfs
-git add index.html
-git diff --cached --check
-git commit -m "feat(portfolio): direciona cards Android para testes internos do Google Play"
-git push origin main
-```
